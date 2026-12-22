@@ -1,0 +1,72 @@
+{
+  "scenario_id": "S2_moto_cutin",
+  "scenario_name": "moto_cutin",
+  "seed": 43,
+  "world_path": "simulation/webots/worlds/roadwise_p5_moto_cutin.wbt",
+  "sumo_config_path": "simulation/webots/worlds/scenarios/moto_cutin/sumo.sumocfg",
+  "ego_spawn": {
+    "x": -120.0,
+    "y": 6.875,
+    "heading_rad": 3.141592653589793,
+    "length": 4.93,
+    "width": 1.86
+  },
+  "initial_per_dir": 120,
+  "vehicle_mix": {
+    "car": 0.7,
+    "motorcycle": 0.15,
+    "truck": 0.15
+  },
+  "description": "Fast motorcycle closes on slow truck in lane 0_1 and cuts left into ego lane 0_2 ahead of ego.",
+  "expected_trigger_time_s": 5.5,
+  "actual_trigger_time_s": 5.51,
+  "observed_event_metadata": {
+    "actor": "p5_moto_cutin",
+    "event": "lane_0_1_to_0_2_cutin_onset",
+    "y_m": 10.59
+  },
+  "key_actors": [
+    {
+      "sumo_id": "p5_slow_truck_lead",
+      "role": "blocking_slow_truck",
+      "vehicle_class": "truck",
+      "length": 8.0,
+      "width": 2.4,
+      "initial_lane": "0_1",
+      "initial_world_x": -271.0,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 11.5
+    },
+    {
+      "sumo_id": "p5_slow_truck_1",
+      "role": "slow_truck_overtaken",
+      "vehicle_class": "truck",
+      "length": 8.0,
+      "width": 2.4,
+      "initial_lane": "0_1",
+      "initial_world_x": -231.0,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 11.5
+    },
+    {
+      "sumo_id": "p5_moto_cutin",
+      "role": "cutting_in_motorcycle",
+      "vehicle_class": "motorcycle",
+      "length": 2.8,
+      "width": 0.9,
+      "initial_lane": "0_1",
+      "initial_world_x": -170.6,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 17.5
+    }
+  ],
+  "acceptance_criteria": {
+    "min_sim_duration_s": 20.0,
+    "min_detection_rate": 0.65,
+    "min_track_continuity": 0.55,
+    "max_p95_latency_ms": 100.0,
+    "require_key_actors_detected": true,
+    "require_risk_detection": true
+  },
+  "latest_run_dir": "experiments/shadow_20261221_002521"
+}

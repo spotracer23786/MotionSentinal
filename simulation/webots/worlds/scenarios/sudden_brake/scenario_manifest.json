@@ -1,0 +1,50 @@
+{
+  "scenario_id": "S3_sudden_braking",
+  "scenario_name": "sudden_brake",
+  "seed": 44,
+  "world_path": "simulation/webots/worlds/roadwise_p5_sudden_brake.wbt",
+  "sumo_config_path": "simulation/webots/worlds/scenarios/sudden_brake/sumo.sumocfg",
+  "ego_spawn": {
+    "x": -120.0,
+    "y": 6.875,
+    "heading_rad": 3.141592653589793,
+    "length": 4.93,
+    "width": 1.86
+  },
+  "initial_per_dir": 120,
+  "vehicle_mix": {
+    "car": 0.8,
+    "truck": 0.1,
+    "motorcycle": 0.1
+  },
+  "description": "Lead car in ego lane abruptly decelerates from 17.0 m/s to 3.5 m/s at t=7.5s via SUMO variableSpeedSign.",
+  "expected_trigger_time_s": 7.5,
+  "actual_trigger_time_s": 7.91,
+  "observed_event_metadata": {
+    "actor": "p5_lead_brake",
+    "event": "vss_decel_onset",
+    "observed_speed_mps": 15.7
+  },
+  "key_actors": [
+    {
+      "sumo_id": "p5_lead_brake",
+      "role": "sudden_braking_lead",
+      "vehicle_class": "car",
+      "length": 4.8,
+      "width": 1.9,
+      "initial_lane": "0_2",
+      "initial_world_x": -171.6,
+      "initial_world_y": 7.03,
+      "initial_speed_mps": 17.0
+    }
+  ],
+  "acceptance_criteria": {
+    "min_sim_duration_s": 20.0,
+    "min_detection_rate": 0.65,
+    "min_track_continuity": 0.55,
+    "max_p95_latency_ms": 100.0,
+    "require_key_actors_detected": true,
+    "require_risk_detection": true
+  },
+  "latest_run_dir": "experiments/shadow_20261221_002655"
+}

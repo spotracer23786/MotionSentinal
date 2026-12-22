@@ -1,0 +1,7 @@
+<routes>
+  <vType id="p8d_slow" accel="1.5" decel="4.5" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="5.0" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="p8d_fast" accel="2.5" decel="5.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="19.5" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <vehicle id="p8d_slow_car" type="p8d_slow" route="1" depart="0" departLane="2" departPos="174.00" departSpeed="5.0"/>
+  <vehicle id="p8d_fast_rear" type="p8d_fast" route="1" depart="0" departLane="3" departPos="72.00" departSpeed="19.5"/>
+</routes>

@@ -1,0 +1,222 @@
+{
+  "device": "cuda",
+  "iterations": 30,
+  "benchmarks": [
+    {
+      "tracks": 1,
+      "active_tracks_in_pipe": 0,
+      "predicted_tracks_in_pipe": 1,
+      "prediction_v2_v3": {
+        "mean_ms": 13.973,
+        "median_ms": 13.539,
+        "p95_ms": 16.046,
+        "max_ms": 26.282
+      },
+      "geometry_vectorized": {
+        "mean_ms": 1.245,
+        "median_ms": 1.046,
+        "p95_ms": 2.336,
+        "max_ms": 2.398
+      },
+      "geometry_scalar_equiv_est_ms": 3.725,
+      "planner_and_supervisor": {
+        "mean_ms": 2.945,
+        "median_ms": 2.89,
+        "p95_ms": 3.915,
+        "max_ms": 4.141
+      },
+      "risk_eval_batch": {
+        "mean_ms": 2.16,
+        "median_ms": 2.018,
+        "p95_ms": 3.056,
+        "max_ms": 3.392
+      },
+      "pipeline_total": {
+        "mean_ms": 23.37,
+        "median_ms": 23.147,
+        "p95_ms": 26.861,
+        "max_ms": 27.038
+      }
+    },
+    {
+      "tracks": 5,
+      "active_tracks_in_pipe": 0,
+      "predicted_tracks_in_pipe": 5,
+      "prediction_v2_v3": {
+        "mean_ms": 14.202,
+        "median_ms": 13.776,
+        "p95_ms": 16.757,
+        "max_ms": 17.461
+      },
+      "geometry_vectorized": {
+        "mean_ms": 3.328,
+        "median_ms": 3.231,
+        "p95_ms": 4.311,
+        "max_ms": 4.351
+      },
+      "geometry_scalar_equiv_est_ms": 20.658,
+      "planner_and_supervisor": {
+        "mean_ms": 5.337,
+        "median_ms": 5.127,
+        "p95_ms": 6.886,
+        "max_ms": 7.258
+      },
+      "risk_eval_batch": {
+        "mean_ms": 4.951,
+        "median_ms": 4.884,
+        "p95_ms": 5.783,
+        "max_ms": 6.313
+      },
+      "pipeline_total": {
+        "mean_ms": 44.403,
+        "median_ms": 42.696,
+        "p95_ms": 60.202,
+        "max_ms": 81.968
+      }
+    },
+    {
+      "tracks": 10,
+      "active_tracks_in_pipe": 0,
+      "predicted_tracks_in_pipe": 10,
+      "prediction_v2_v3": {
+        "mean_ms": 21.846,
+        "median_ms": 16.735,
+        "p95_ms": 54.708,
+        "max_ms": 76.87
+      },
+      "geometry_vectorized": {
+        "mean_ms": 5.78,
+        "median_ms": 5.704,
+        "p95_ms": 6.468,
+        "max_ms": 8.246
+      },
+      "geometry_scalar_equiv_est_ms": 39.135,
+      "planner_and_supervisor": {
+        "mean_ms": 8.064,
+        "median_ms": 7.916,
+        "p95_ms": 9.298,
+        "max_ms": 9.841
+      },
+      "risk_eval_batch": {
+        "mean_ms": 13.689,
+        "median_ms": 8.942,
+        "p95_ms": 11.185,
+        "max_ms": 148.134
+      },
+      "pipeline_total": {
+        "mean_ms": 101.829,
+        "median_ms": 83.273,
+        "p95_ms": 212.409,
+        "max_ms": 332.283
+      }
+    },
+    {
+      "tracks": 20,
+      "active_tracks_in_pipe": 0,
+      "predicted_tracks_in_pipe": 20,
+      "prediction_v2_v3": {
+        "mean_ms": 28.322,
+        "median_ms": 28.445,
+        "p95_ms": 34.32,
+        "max_ms": 36.921
+      },
+      "geometry_vectorized": {
+        "mean_ms": 13.057,
+        "median_ms": 12.695,
+        "p95_ms": 15.52,
+        "max_ms": 15.9
+      },
+      "geometry_scalar_equiv_est_ms": 94.08,
+      "planner_and_supervisor": {
+        "mean_ms": 16.468,
+        "median_ms": 15.048,
+        "p95_ms": 23.343,
+        "max_ms": 33.079
+      },
+      "risk_eval_batch": {
+        "mean_ms": 33.411,
+        "median_ms": 21.78,
+        "p95_ms": 114.349,
+        "max_ms": 213.272
+      },
+      "pipeline_total": {
+        "mean_ms": 187.507,
+        "median_ms": 136.398,
+        "p95_ms": 429.556,
+        "max_ms": 588.986
+      }
+    },
+    {
+      "tracks": 32,
+      "active_tracks_in_pipe": 0,
+      "predicted_tracks_in_pipe": 32,
+      "prediction_v2_v3": {
+        "mean_ms": 43.513,
+        "median_ms": 40.991,
+        "p95_ms": 64.872,
+        "max_ms": 76.925
+      },
+      "geometry_vectorized": {
+        "mean_ms": 19.53,
+        "median_ms": 18.724,
+        "p95_ms": 24.014,
+        "max_ms": 24.802
+      },
+      "geometry_scalar_equiv_est_ms": 149.521,
+      "planner_and_supervisor": {
+        "mean_ms": 24.422,
+        "median_ms": 22.942,
+        "p95_ms": 31.758,
+        "max_ms": 34.147
+      },
+      "risk_eval_batch": {
+        "mean_ms": 66.169,
+        "median_ms": 31.913,
+        "p95_ms": 249.516,
+        "max_ms": 286.093
+      },
+      "pipeline_total": {
+        "mean_ms": 208.134,
+        "median_ms": 173.606,
+        "p95_ms": 326.803,
+        "max_ms": 376.733
+      }
+    },
+    {
+      "tracks": 64,
+      "active_tracks_in_pipe": 0,
+      "predicted_tracks_in_pipe": 64,
+      "prediction_v2_v3": {
+        "mean_ms": 71.965,
+        "median_ms": 72.303,
+        "p95_ms": 80.246,
+        "max_ms": 95.883
+      },
+      "geometry_vectorized": {
+        "mean_ms": 41.363,
+        "median_ms": 37.881,
+        "p95_ms": 57.588,
+        "max_ms": 60.697
+      },
+      "geometry_scalar_equiv_est_ms": 259.31,
+      "planner_and_supervisor": {
+        "mean_ms": 38.478,
+        "median_ms": 37.846,
+        "p95_ms": 44.592,
+        "max_ms": 47.365
+      },
+      "risk_eval_batch": {
+        "mean_ms": 108.917,
+        "median_ms": 52.533,
+        "p95_ms": 237.264,
+        "max_ms": 256.176
+      },
+      "pipeline_total": {
+        "mean_ms": 392.79,
+        "median_ms": 439.363,
+        "p95_ms": 496.657,
+        "max_ms": 633.536
+      }
+    }
+  ]
+}

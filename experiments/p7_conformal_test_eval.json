@@ -1,0 +1,201 @@
+{
+  "calibration_params": {
+    "version": "p7.conformal.v1",
+    "base_scale": 1.0,
+    "horizon_factors": {
+      "0.5s": 0.8515,
+      "1.0s": 1.0353,
+      "2.0s": 1.0718,
+      "3.0s": 1.0282
+    },
+    "quality_factors": {
+      "high": 1.0,
+      "medium": 1.15,
+      "low": 1.32
+    },
+    "behavior_factors": {
+      "stable": 0.85,
+      "changing_speed": 1.0765,
+      "turning": 1.0576,
+      "sudden_braking": 1.3739
+    },
+    "coasting_factor": 1.1729,
+    "coasting_rate_per_s": 0.28,
+    "reacquired_factor": 1.15,
+    "kalman_coupling": 1.0,
+    "max_scale": 3.0,
+    "val_samples_used": 780
+  },
+  "highway_test": {
+    "split": "highway_v3_test (n=480)",
+    "count": 480,
+    "raw_sigma_calibration": {
+      "count": 14400,
+      "mean_error_m": 1.7392,
+      "mean_radial_sigma_m": 2.4138,
+      "rms_standardized_residual": 1.0446,
+      "ece": 0.0838,
+      "pearson_r_err_unc": 0.5532,
+      "spearman_rho_err_unc": 0.7155,
+      "picp": {
+        "50%": {
+          "nominal": 0.5,
+          "empirical_coverage": 0.7279,
+          "abs_error": 0.2279,
+          "mean_radius_m": 2.01
+        },
+        "80%": {
+          "nominal": 0.8,
+          "empirical_coverage": 0.8419,
+          "abs_error": 0.0419,
+          "mean_radius_m": 3.062
+        },
+        "90%": {
+          "nominal": 0.9,
+          "empirical_coverage": 0.879,
+          "abs_error": 0.021,
+          "mean_radius_m": 3.663
+        },
+        "95%": {
+          "nominal": 0.95,
+          "empirical_coverage": 0.9058,
+          "abs_error": 0.0442,
+          "mean_radius_m": 4.178
+        }
+      },
+      "final_step_picp": {
+        "50%": 0.6542,
+        "80%": 0.8146,
+        "90%": 0.8646,
+        "95%": 0.9021
+      }
+    },
+    "conformal_calibration": {
+      "count": 14400,
+      "mean_error_m": 1.7392,
+      "mean_radial_sigma_m": 2.9981,
+      "rms_standardized_residual": 0.9212,
+      "ece": 0.0993,
+      "pearson_r_err_unc": 0.5649,
+      "spearman_rho_err_unc": 0.7291,
+      "picp": {
+        "50%": {
+          "nominal": 0.5,
+          "empirical_coverage": 0.7811,
+          "abs_error": 0.2811,
+          "mean_radius_m": 2.496
+        },
+        "80%": {
+          "nominal": 0.8,
+          "empirical_coverage": 0.8874,
+          "abs_error": 0.0874,
+          "mean_radius_m": 3.803
+        },
+        "90%": {
+          "nominal": 0.9,
+          "empirical_coverage": 0.926,
+          "abs_error": 0.026,
+          "mean_radius_m": 4.549
+        },
+        "95%": {
+          "nominal": 0.95,
+          "empirical_coverage": 0.9474,
+          "abs_error": 0.0026,
+          "mean_radius_m": 5.189
+        }
+      },
+      "final_step_picp": {
+        "50%": 0.7354,
+        "80%": 0.8812,
+        "90%": 0.9333,
+        "95%": 0.9521
+      }
+    }
+  },
+  "av2_test": {
+    "split": "argoverse2_v2_test (n=300)",
+    "count": 300,
+    "raw_sigma_calibration": {
+      "count": 9000,
+      "mean_error_m": 1.4096,
+      "mean_radial_sigma_m": 2.1048,
+      "rms_standardized_residual": 0.9579,
+      "ece": 0.0786,
+      "pearson_r_err_unc": 0.5241,
+      "spearman_rho_err_unc": 0.6621,
+      "picp": {
+        "50%": {
+          "nominal": 0.5,
+          "empirical_coverage": 0.7264,
+          "abs_error": 0.2264,
+          "mean_radius_m": 1.752
+        },
+        "80%": {
+          "nominal": 0.8,
+          "empirical_coverage": 0.8667,
+          "abs_error": 0.0667,
+          "mean_radius_m": 2.67
+        },
+        "90%": {
+          "nominal": 0.9,
+          "empirical_coverage": 0.9056,
+          "abs_error": 0.0056,
+          "mean_radius_m": 3.194
+        },
+        "95%": {
+          "nominal": 0.95,
+          "empirical_coverage": 0.9342,
+          "abs_error": 0.0158,
+          "mean_radius_m": 3.643
+        }
+      },
+      "final_step_picp": {
+        "50%": 0.6933,
+        "80%": 0.8533,
+        "90%": 0.8967,
+        "95%": 0.93
+      }
+    },
+    "conformal_calibration": {
+      "count": 9000,
+      "mean_error_m": 1.4096,
+      "mean_radial_sigma_m": 2.3274,
+      "rms_standardized_residual": 0.8876,
+      "ece": 0.084,
+      "pearson_r_err_unc": 0.5145,
+      "spearman_rho_err_unc": 0.6439,
+      "picp": {
+        "50%": {
+          "nominal": 0.5,
+          "empirical_coverage": 0.737,
+          "abs_error": 0.237,
+          "mean_radius_m": 1.938
+        },
+        "80%": {
+          "nominal": 0.8,
+          "empirical_coverage": 0.8729,
+          "abs_error": 0.0729,
+          "mean_radius_m": 2.953
+        },
+        "90%": {
+          "nominal": 0.9,
+          "empirical_coverage": 0.9227,
+          "abs_error": 0.0227,
+          "mean_radius_m": 3.532
+        },
+        "95%": {
+          "nominal": 0.95,
+          "empirical_coverage": 0.9464,
+          "abs_error": 0.0036,
+          "mean_radius_m": 4.028
+        }
+      },
+      "final_step_picp": {
+        "50%": 0.7233,
+        "80%": 0.8767,
+        "90%": 0.9167,
+        "95%": 0.9467
+      }
+    }
+  }
+}

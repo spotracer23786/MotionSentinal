@@ -1,0 +1,21 @@
+<routes>
+  <vType id="w_car" accel="2.2" decel="6.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="11.5" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="w_moto" accel="3.0" decel="5.0" sigma="0.0" length="2.8" width="0.9" minGap="2.0" maxSpeed="13.5" guiShape="motorcycle" vClass="motorcycle" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="w_truck" accel="1.0" decel="4.0" sigma="0.0" length="8.0" width="2.4" minGap="4.0" maxSpeed="8.8" guiShape="truck" vClass="truck" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="w_bus" accel="1.0" decel="4.0" sigma="0.0" length="10.0" width="2.5" minGap="4.5" maxSpeed="9.2" guiShape="bus" vClass="bus" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="w_opp_car" accel="2.0" decel="5.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="12.5" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <route id="0" edges="1"/>
+  <vehicle id="w_lead_car" type="w_car" route="1" depart="0" departLane="2" departPos="165.00" departSpeed="9.5"/>
+  <vehicle id="w_truck_left" type="w_truck" route="1" depart="0" departLane="1" departPos="172.00" departSpeed="8.6"/>
+  <vehicle id="w_moto_right" type="w_moto" route="1" depart="0" departLane="3" departPos="165.00" departSpeed="12.0"/>
+  <vehicle id="w_bus_left_ahead" type="w_bus" route="1" depart="0" departLane="1" departPos="206.00" departSpeed="9.0"/>
+  <vehicle id="w_car_right_ahead" type="w_car" route="1" depart="0" departLane="3" departPos="192.00" departSpeed="10.0"/>
+  <vehicle id="w_car_ahead_lane2" type="w_car" route="1" depart="0" departLane="2" departPos="198.00" departSpeed="10.2"/>
+  <vehicle id="w_truck_right_far" type="w_truck" route="1" depart="0" departLane="3" departPos="228.00" departSpeed="8.8"/>
+  <vehicle id="w_car_behind_left" type="w_car" route="1" depart="0" departLane="1" departPos="72.00" departSpeed="10.2"/>
+  <vehicle id="w_moto_behind_right" type="w_moto" route="1" depart="0" departLane="3" departPos="72.00" departSpeed="11.8"/>
+  <vehicle id="w_opp_car_1" type="w_opp_car" route="0" depart="0" departLane="1" departPos="4760.00" departSpeed="11.5"/>
+  <vehicle id="w_opp_truck_1" type="w_truck" route="0" depart="0" departLane="2" departPos="4720.00" departSpeed="8.5"/>
+  <vehicle id="w_opp_bus_1" type="w_bus" route="0" depart="0" departLane="3" departPos="4670.00" departSpeed="9.0"/>
+</routes>

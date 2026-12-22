@@ -1,0 +1,94 @@
+[
+  {
+    "world": "roadwise_demo_mixed_3d.wbt",
+    "tag": "demo_3d_mixed",
+    "camera": "chase",
+    "mp4": "assets/final_demo/webots_footage/01_webots_mixed_traffic_1080p.mp4",
+    "video": {
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 511,
+      "duration_s": 17.03,
+      "frame_motion_mad": 11.34
+    },
+    "run_dir": "p7t_demo_3d_mixed_20261222_112636",
+    "collisions": 0,
+    "road_departures": 0,
+    "min_gt_clr_m": 14.059,
+    "ego_speed_min_mps": 0.0,
+    "ego_speed_max_mps": 10.247,
+    "detection_rate": 0.8999,
+    "track_continuity": 0.9522
+  },
+  {
+    "world": "roadwise_demo_following_3d.wbt",
+    "tag": "demo_3d_following",
+    "camera": "chase",
+    "mp4": "assets/final_demo/webots_footage/02_webots_adaptive_following_1080p.mp4",
+    "video": {
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 683,
+      "duration_s": 22.77,
+      "frame_motion_mad": 12.73
+    },
+    "run_dir": "p7t_demo_3d_following_20261222_112818",
+    "collisions": 0,
+    "road_departures": 0,
+    "min_gt_clr_m": 12.488,
+    "ego_speed_min_mps": 0.0,
+    "ego_speed_max_mps": 9.856,
+    "detection_rate": 1.0,
+    "track_continuity": 1.0
+  },
+  {
+    "world": "roadwise_demo_braking_3d.wbt",
+    "tag": "demo_3d_braking",
+    "camera": "rear_side",
+    "mp4": "assets/final_demo/webots_footage/03_webots_sudden_braking_1080p.mp4",
+    "video": {
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 574,
+      "duration_s": 19.13,
+      "frame_motion_mad": 12.01
+    },
+    "run_dir": "p7t_demo_3d_braking_20261222_113056",
+    "collisions": 0,
+    "road_departures": 0,
+    "min_gt_clr_m": 9.476,
+    "ego_speed_min_mps": 0.0,
+    "ego_speed_max_mps": 10.211,
+    "detection_rate": 0.8241,
+    "track_continuity": 0.8637
+  },
+  {
+    "world": "roadwise_demo_wide_3d.wbt",
+    "tag": "demo_3d_wide",
+    "camera": "wide",
+    "mp4": "assets/final_demo/webots_footage/04_webots_wide_traffic_1080p.mp4",
+    "video": {
+      "ok": true,
+      "width": 1920,
+      "height": 1080,
+      "fps": 30.0,
+      "frames": 522,
+      "duration_s": 17.4,
+      "frame_motion_mad": 10.38
+    },
+    "run_dir": "p7t_demo_3d_wide_20261222_114308",
+    "collisions": 0,
+    "road_departures": 0,
+    "min_gt_clr_m": 2.115,
+    "ego_speed_min_mps": 0.0,
+    "ego_speed_max_mps": 10.255,
+    "detection_rate": 0.7326,
+    "track_continuity": 0.7304
+  }
+]

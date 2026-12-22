@@ -1,0 +1,15 @@
+<routes>
+  <vType id="p8c_slow" accel="1.5" decel="4.5" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="5.0" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="p8c_fast" accel="2.5" decel="5.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="17.5" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="p8c_truck" accel="1.0" decel="4.0" sigma="0.0" length="8.0" width="2.4" minGap="4.0" maxSpeed="5.5" guiShape="truck" vClass="truck" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="p8c_bus" accel="1.0" decel="4.0" sigma="0.0" length="10.0" width="2.5" minGap="4.5" maxSpeed="8.0" guiShape="bus" vClass="bus" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="p8c_moto" accel="3.0" decel="5.0" sigma="0.0" length="2.8" width="0.9" minGap="2.0" maxSpeed="15.0" guiShape="motorcycle" vClass="motorcycle" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <route id="0" edges="1"/>
+  <vehicle id="p8c_slow_car" type="p8c_slow" route="1" depart="0" departLane="2" departPos="174.00" departSpeed="5.0"/>
+  <vehicle id="p8c_blocker_fast" type="p8c_fast" route="1" depart="0" departLane="3" departPos="72.00" departSpeed="17.5"/>
+  <vehicle id="p8c_truck_right" type="p8c_truck" route="1" depart="0" departLane="1" departPos="172.00" departSpeed="5.5"/>
+  <vehicle id="p8c_bus_right_far" type="p8c_bus" route="1" depart="0" departLane="1" departPos="215.00" departSpeed="8.0"/>
+  <vehicle id="p8c_moto_ahead_pass" type="p8c_moto" route="1" depart="0" departLane="3" departPos="210.00" departSpeed="15.0"/>
+  <vehicle id="p8c_opp_car" type="p8c_fast" route="0" depart="0" departLane="2" departPos="4760.00" departSpeed="13.0"/>
+</routes>

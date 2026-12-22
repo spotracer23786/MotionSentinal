@@ -1,0 +1,5 @@
+<routes>
+  <vType id="p8b_stopped" accel="0.1" decel="5.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="0.01" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <vehicle id="p8b_stopped_car" type="p8b_stopped" route="1" depart="0" departLane="2" departPos="185.00" departSpeed="0.0"/>
+</routes>

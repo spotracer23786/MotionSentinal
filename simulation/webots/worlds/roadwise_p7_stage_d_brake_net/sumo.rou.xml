@@ -1,0 +1,8 @@
+<routes>
+  <vType id="d2_lead" accel="2.0" decel="6.5" emergencyDecel="8.0" sigma="0.0" length="4.8" width="1.9" minGap="2.5" maxSpeed="10.0" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="d2_adj" accel="1.5" decel="4.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="9.5" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <vehicle id="d2_lead_car" type="d2_lead" route="1" depart="0" departLane="2" departPos="165.00" departSpeed="9.5"/>
+  <vehicle id="d2_adj_left" type="d2_adj" route="1" depart="0" departLane="1" departPos="168.00" departSpeed="9.0"/>
+  <vehicle id="d2_adj_right" type="d2_adj" route="1" depart="0" departLane="3" departPos="170.00" departSpeed="9.0"/>
+</routes>

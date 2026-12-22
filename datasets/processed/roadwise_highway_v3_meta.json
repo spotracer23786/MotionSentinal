@@ -1,0 +1,21 @@
+{
+  "dataset_path": "datasets/processed/roadwise_highway_v3.npz",
+  "provenance": "SUMO 1.29 synthetic mixed highway episodes + simulated radar noise & coasting gaps",
+  "disjoint_evaluation_guarantee": "SUMO seeds 1001..1012; completely disjoint from P5/P6 live seeds 42..48 and AV2 val/test",
+  "total_samples": 2880,
+  "train_samples": 1920,
+  "val_samples": 480,
+  "test_samples": 480,
+  "behavior_counts": {
+    "changing_speed": 1872,
+    "stable": 1008
+  },
+  "class_counts": {
+    "bus": 242,
+    "car": 1875,
+    "motorcycle": 424,
+    "trailer": 156,
+    "truck": 183
+  },
+  "coasting_samples": 1011
+}

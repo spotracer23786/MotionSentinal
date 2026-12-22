@@ -1,0 +1,5 @@
+<routes>
+  <vType id="p7c_lead" accel="2.2" decel="6.5" emergencyDecel="7.5" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="14.0" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <vehicle id="p7c_lead_car" type="p7c_lead" route="1" depart="0" departLane="2" departPos="165.00" departSpeed="9.50"/>
+</routes>

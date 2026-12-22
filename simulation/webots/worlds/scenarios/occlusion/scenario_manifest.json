@@ -1,0 +1,74 @@
+{
+  "scenario_id": "S6_radar_occlusion",
+  "scenario_name": "occlusion",
+  "seed": 47,
+  "world_path": "simulation/webots/worlds/roadwise_p5_occlusion.wbt",
+  "sumo_config_path": "simulation/webots/worlds/scenarios/occlusion/sumo.sumocfg",
+  "ego_spawn": {
+    "x": -120.0,
+    "y": 6.875,
+    "heading_rad": 3.141592653589793,
+    "length": 4.93,
+    "width": 1.86
+  },
+  "initial_per_dir": 90,
+  "vehicle_mix": {
+    "car": 0.8,
+    "bus": 0.1,
+    "truck": 0.1
+  },
+  "description": "Target car moves from lane 1 into lane 2 ahead of wide trailer [5.5s, 10.0s], triggering Webots physical radar occlusion and reacquisition.",
+  "expected_trigger_time_s": 5.5,
+  "actual_trigger_time_s": 6.41,
+  "observed_event_metadata": {
+    "actor": "p5_occluded_car",
+    "event": "lane_0_3_to_0_2_behind_trailer_onset",
+    "y_m": 3.36
+  },
+  "key_actors": [
+    {
+      "sumo_id": "p5_blocker_trailer",
+      "role": "occluding_trailer",
+      "vehicle_class": "trailer",
+      "length": 14.0,
+      "width": 2.5,
+      "initial_lane": "0_2",
+      "initial_world_x": -167.0,
+      "initial_world_y": 7.03,
+      "initial_speed_mps": 15.5
+    },
+    {
+      "sumo_id": "p5_occluded_car",
+      "role": "occluded_target_car",
+      "vehicle_class": "car",
+      "length": 4.8,
+      "width": 1.9,
+      "initial_lane": "0_1",
+      "initial_world_x": -193.6,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 16.5
+    },
+    {
+      "sumo_id": "p5_occ_trigger_truck",
+      "role": "downstream_slow_truck",
+      "vehicle_class": "truck",
+      "length": 8.0,
+      "width": 2.4,
+      "initial_lane": "0_2",
+      "initial_world_x": -236.0,
+      "initial_world_y": 7.03,
+      "initial_speed_mps": 13.0
+    }
+  ],
+  "acceptance_criteria": {
+    "min_sim_duration_s": 20.0,
+    "min_detection_rate": 0.55,
+    "min_track_continuity": 0.45,
+    "max_p95_latency_ms": 100.0,
+    "require_key_actors_detected": true,
+    "require_occlusion_observed": true,
+    "occluded_actor_id": "p5_occluded_car",
+    "min_occlusion_steps": 2
+  },
+  "latest_run_dir": "experiments/shadow_20261221_003259"
+}

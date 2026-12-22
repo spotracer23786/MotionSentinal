@@ -1,0 +1,107 @@
+{
+  "scenario_id": "S4_multi_lane_changes",
+  "scenario_name": "lane_changes",
+  "seed": 45,
+  "world_path": "simulation/webots/worlds/roadwise_p5_lane_changes.wbt",
+  "sumo_config_path": "simulation/webots/worlds/scenarios/lane_changes/sumo.sumocfg",
+  "ego_spawn": {
+    "x": -120.0,
+    "y": 6.875,
+    "heading_rad": 3.141592653589793,
+    "length": 4.93,
+    "width": 1.86
+  },
+  "initial_per_dir": 150,
+  "vehicle_mix": {
+    "car": 0.65,
+    "bus": 0.15,
+    "truck": 0.15,
+    "motorcycle": 0.05
+  },
+  "description": "Bidirectional multi-lane overtaking involving faster cars weaving past slower buses and trucks.",
+  "expected_trigger_time_s": 5.5,
+  "actual_trigger_time_s": 5.71,
+  "observed_event_metadata": {
+    "event": "bidirectional_lane_change_onsets",
+    "actor_onsets_s": {
+      "p5_car_right_1": 5.71,
+      "p5_car_left_1": 5.71
+    }
+  },
+  "key_actors": [
+    {
+      "sumo_id": "p5_slow_bus_1",
+      "role": "slow_bus_lane1",
+      "vehicle_class": "bus",
+      "length": 10.0,
+      "width": 2.5,
+      "initial_lane": "0_1",
+      "initial_world_x": -230.0,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 11.0
+    },
+    {
+      "sumo_id": "p5_car_left_1",
+      "role": "car_overtaking_left_1_to_2",
+      "vehicle_class": "car",
+      "length": 4.8,
+      "width": 1.9,
+      "initial_lane": "0_1",
+      "initial_world_x": -175.6,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 20.5
+    },
+    {
+      "sumo_id": "p5_slow_truck_1",
+      "role": "slow_truck_lane3",
+      "vehicle_class": "truck",
+      "length": 8.0,
+      "width": 2.4,
+      "initial_lane": "0_3",
+      "initial_world_x": -241.0,
+      "initial_world_y": 3.18,
+      "initial_speed_mps": 11.5
+    },
+    {
+      "sumo_id": "p5_car_right_1",
+      "role": "car_overtaking_right_3_to_2",
+      "vehicle_class": "car",
+      "length": 4.8,
+      "width": 1.9,
+      "initial_lane": "0_3",
+      "initial_world_x": -185.6,
+      "initial_world_y": 3.18,
+      "initial_speed_mps": 21.0
+    },
+    {
+      "sumo_id": "p5_slow_bus_2",
+      "role": "downstream_slow_bus",
+      "vehicle_class": "bus",
+      "length": 10.0,
+      "width": 2.5,
+      "initial_lane": "0_1",
+      "initial_world_x": -325.0,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 11.0
+    },
+    {
+      "sumo_id": "p5_car_left_2",
+      "role": "downstream_overtaking_car",
+      "vehicle_class": "car",
+      "length": 4.8,
+      "width": 1.9,
+      "initial_lane": "0_1",
+      "initial_world_x": -272.6,
+      "initial_world_y": 10.87,
+      "initial_speed_mps": 20.5
+    }
+  ],
+  "acceptance_criteria": {
+    "min_sim_duration_s": 20.0,
+    "min_detection_rate": 0.65,
+    "min_track_continuity": 0.5,
+    "max_p95_latency_ms": 100.0,
+    "require_key_actors_detected": true
+  },
+  "latest_run_dir": "experiments/shadow_20261221_002928"
+}

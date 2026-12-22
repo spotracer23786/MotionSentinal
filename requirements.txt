@@ -1,0 +1,17 @@
+# Core numerical, ML, and evaluation dependencies (verified on Python 3.11.9)
+numpy>=1.26.0
+scipy>=1.11.0
+pandas>=2.0.0
+torch>=2.1.0
+scikit-learn>=1.3.0
+
+# Visualization & rendering (P4.4 Tkinter+Pillow UI + legacy M1 Pygame + plots)
+pillow>=10.0.0
+matplotlib>=3.8.0
+pygame>=2.5.0
+
+# Testing
+pytest>=8.0.0
+
+# Optional (only required to re-extract processed windows from raw Argoverse 2)
+# av2>=0.3.6

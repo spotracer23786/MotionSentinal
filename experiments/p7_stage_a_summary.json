@@ -1,0 +1,251 @@
+{
+  "stage_a_all_passed": true,
+  "scenarios": [
+    {
+      "scenario_name": "high",
+      "log_dir": "shadow_20261221_111837",
+      "sim_duration_s": 22.3,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "gru_v3_calibrated": 169,
+        "cv_fallback": 54,
+        "no_traffic": 1
+      },
+      "gru_v3_driven_steps": 169,
+      "blind_zone_left_states": {
+        "CLEAR": 165,
+        "OCCUPIED": 59
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 217,
+        "OCCUPIED": 7
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 11,
+      "cmd_invalid_steps": 11,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 0,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [],
+      "id_switches": 143,
+      "detection_rate": 0.4361,
+      "mean_latency_ms": 78.53,
+      "p95_latency_ms": 119.78,
+      "completed_forecasts": 334,
+      "stage_a_scenario_passed": true
+    },
+    {
+      "scenario_name": "moto_cutin",
+      "log_dir": "shadow_20261221_112207",
+      "sim_duration_s": 23.4,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "gru_v3_calibrated": 181,
+        "cv_fallback": 53,
+        "no_traffic": 1
+      },
+      "gru_v3_driven_steps": 181,
+      "blind_zone_left_states": {
+        "CLEAR": 219,
+        "OCCUPIED": 16
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 223,
+        "OCCUPIED": 12
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 0,
+      "cmd_invalid_steps": 0,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 0,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [],
+      "id_switches": 6,
+      "detection_rate": 0.8313,
+      "mean_latency_ms": 32.81,
+      "p95_latency_ms": 51.09,
+      "completed_forecasts": 239,
+      "stage_a_scenario_passed": true
+    },
+    {
+      "scenario_name": "sudden_brake",
+      "log_dir": "shadow_20261221_112344",
+      "sim_duration_s": 24.5,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "cv_fallback": 108,
+        "gru_v3_calibrated": 76,
+        "no_traffic": 62
+      },
+      "gru_v3_driven_steps": 76,
+      "blind_zone_left_states": {
+        "CLEAR": 140,
+        "OCCUPIED": 106
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 143,
+        "OCCUPIED": 103
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 140,
+      "cmd_invalid_steps": 140,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 0,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [],
+      "id_switches": 8,
+      "detection_rate": 0.3446,
+      "mean_latency_ms": 19.37,
+      "p95_latency_ms": 45.45,
+      "completed_forecasts": 60,
+      "stage_a_scenario_passed": true
+    },
+    {
+      "scenario_name": "lane_changes",
+      "log_dir": "shadow_20261221_112539",
+      "sim_duration_s": 23.4,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "gru_v3_calibrated": 159,
+        "cv_fallback": 75,
+        "no_traffic": 1
+      },
+      "gru_v3_driven_steps": 159,
+      "blind_zone_left_states": {
+        "CLEAR": 224,
+        "OCCUPIED": 11
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 196,
+        "OCCUPIED": 39
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 105,
+      "cmd_invalid_steps": 105,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 1,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [
+        {
+          "sim_time_s": 13.81,
+          "min_same_ttc_s": null,
+          "min_same_clr_m": 0.391,
+          "proposed": "accelerate",
+          "approved": "accelerate"
+        }
+      ],
+      "id_switches": 22,
+      "detection_rate": 0.6188,
+      "mean_latency_ms": 37.74,
+      "p95_latency_ms": 63.13,
+      "completed_forecasts": 159,
+      "stage_a_scenario_passed": true
+    },
+    {
+      "scenario_name": "merging",
+      "log_dir": "shadow_20261221_112834",
+      "sim_duration_s": 23.7,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "gru_v3_calibrated": 178,
+        "cv_fallback": 59,
+        "no_traffic": 1
+      },
+      "gru_v3_driven_steps": 178,
+      "blind_zone_left_states": {
+        "CLEAR": 232,
+        "OCCUPIED": 6
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 223,
+        "OCCUPIED": 15
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 0,
+      "cmd_invalid_steps": 0,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 0,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [],
+      "id_switches": 9,
+      "detection_rate": 0.6496,
+      "mean_latency_ms": 38.26,
+      "p95_latency_ms": 65.01,
+      "completed_forecasts": 228,
+      "stage_a_scenario_passed": true
+    },
+    {
+      "scenario_name": "occlusion",
+      "log_dir": "shadow_20261221_113057",
+      "sim_duration_s": 24.3,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "gru_v3_calibrated": 190,
+        "cv_fallback": 53,
+        "no_traffic": 1
+      },
+      "gru_v3_driven_steps": 190,
+      "blind_zone_left_states": {
+        "CLEAR": 150,
+        "OCCUPIED": 94
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 221,
+        "OCCUPIED": 23
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 0,
+      "cmd_invalid_steps": 0,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 0,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [],
+      "id_switches": 5,
+      "detection_rate": 0.652,
+      "mean_latency_ms": 44.03,
+      "p95_latency_ms": 88.99,
+      "completed_forecasts": 184,
+      "stage_a_scenario_passed": true
+    },
+    {
+      "scenario_name": "dense_mixed",
+      "log_dir": "shadow_20261221_113249",
+      "sim_duration_s": 22.6,
+      "invalid_ego": 0,
+      "planner_prediction_sources": {
+        "gru_v3_calibrated": 167,
+        "cv_fallback": 59,
+        "no_traffic": 1
+      },
+      "gru_v3_driven_steps": 167,
+      "blind_zone_left_states": {
+        "CLEAR": 209,
+        "OCCUPIED": 18
+      },
+      "blind_zone_right_states": {
+        "CLEAR": 152,
+        "OCCUPIED": 75
+      },
+      "blind_zone_vetoed_steps": 0,
+      "watchdog_estop_steps": 0,
+      "cmd_invalid_steps": 0,
+      "non_estop_cmd_invalid_steps": 0,
+      "opposite_carriageway_nonzero_risk": 0,
+      "missed_hazard_steps": 0,
+      "missed_closing_hazard_steps": 0,
+      "missed_hazard_examples": [],
+      "id_switches": 87,
+      "detection_rate": 0.4396,
+      "mean_latency_ms": 46.05,
+      "p95_latency_ms": 76.83,
+      "completed_forecasts": 212,
+      "stage_a_scenario_passed": true
+    }
+  ]
+}

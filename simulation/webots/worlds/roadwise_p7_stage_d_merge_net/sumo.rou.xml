@@ -1,0 +1,5 @@
+<routes>
+  <vType id="d4_merge" accel="2.0" decel="4.5" sigma="0.0" length="4.8" width="1.9" minGap="2.5" maxSpeed="7.2" lcStrategic="5.0" lcCooperative="0.5" lcKeepRight="0.0" lcSpeedGain="0.0"/>
+  <route id="1" edges="0"/>
+  <vehicle id="d4_merge_car" type="d4_merge" route="1" depart="0" departLane="3" departPos="165.00" departSpeed="7.2"/>
+</routes>

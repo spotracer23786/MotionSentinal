@@ -1,0 +1,77 @@
+{
+  "dataset": "datasets\\processed\\roadwise_dataset_v2.npz",
+  "checkpoint": "checkpoints\\roadwise_lstm_v2.pth",
+  "device": "cuda",
+  "test_scenarios": 300,
+  "fusion_weights_fixed": {
+    "stable": 0.2,
+    "changing_speed": 0.4,
+    "turning": 0.2
+  },
+  "metrics": {
+    "cv": {
+      "ADE_m": 1.454830754571378,
+      "FDE_m": 3.637726466143793
+    },
+    "lstm": {
+      "ADE_m": 1.4964232917626699,
+      "FDE_m": 3.598084730307261
+    },
+    "adaptive": {
+      "ADE_m": 1.4027450768071061,
+      "FDE_m": 3.499270389186252
+    }
+  },
+  "wins": {
+    "adaptive_vs_cv_ADE": 165,
+    "adaptive_vs_cv_FDE": 159,
+    "adaptive_vs_lstm_ADE": 194,
+    "adaptive_vs_lstm_FDE": 183,
+    "lstm_vs_cv_ADE": 117,
+    "lstm_vs_cv_FDE": 129
+  },
+  "latency_ms": {
+    "mean": 8.80076533377481,
+    "median": 7.355899957474321,
+    "p95": 15.182215021923188,
+    "max": 117.35930002760142
+  },
+  "behavior_stratified": {
+    "stable": {
+      "count": 86,
+      "fusion_lstm_weight": 0.2,
+      "cv_ADE": 0.8127676231698954,
+      "cv_FDE": 1.867312817827741,
+      "lstm_ADE": 1.0549321673637213,
+      "lstm_FDE": 2.3585371901822643,
+      "adaptive_ADE": 0.8114217318973342,
+      "adaptive_FDE": 1.8575782804985037,
+      "adaptive_beats_cv_ADE_wins": 42,
+      "adaptive_beats_cv_FDE_wins": 40
+    },
+    "changing_speed": {
+      "count": 129,
+      "fusion_lstm_weight": 0.4,
+      "cv_ADE": 1.6438756865085309,
+      "cv_FDE": 4.118784090778995,
+      "lstm_ADE": 1.5878825791815454,
+      "lstm_FDE": 3.9028490878814877,
+      "adaptive_ADE": 1.5525857265779959,
+      "adaptive_FDE": 3.897774918698122,
+      "adaptive_beats_cv_ADE_wins": 76,
+      "adaptive_beats_cv_FDE_wins": 73
+    },
+    "turning": {
+      "count": 85,
+      "fusion_lstm_weight": 0.2,
+      "cv_ADE": 1.8175440849317868,
+      "cv_FDE": 4.698892821170139,
+      "lstm_ADE": 1.8043055108364892,
+      "lstm_FDE": 4.389690451762256,
+      "adaptive_ADE": 1.773619945534114,
+      "adaptive_FDE": 4.555487295540546,
+      "adaptive_beats_cv_ADE_wins": 47,
+      "adaptive_beats_cv_FDE_wins": 46
+    }
+  }
+}

@@ -1,0 +1,51 @@
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.env
+*.log
+
+# Raw & large datasets (never publish 47 GB Argoverse 2 raw data)
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*.npz
+*.parquet
+*.tar
+*.tar.gz
+*.zip
+
+# Model checkpoints & raw run logs (keep locally; allow lightweight top-level experiment reports/metrics)
+checkpoints/
+experiments/*
+!experiments/*.md
+!experiments/*.csv
+!experiments/*.json
+runs/
+outputs/
+dist/
+build/
+
+# C/C++ Webots controller build intermediates & compiled binaries
+simulation/webots/controllers/*/build/
+simulation/webots/controllers/*/*.exe
+*.exe
+*.dll
+*.pdb
+*.o
+*.d
+.env.*
+
+# Webots editor state & legacy backup artifacts
+simulation/webots/worlds/*.wbproj
+simulation/webots/worlds/.*.wbproj
+simulation/webots/worlds/*.broken-backup
+simulation/webots/worlds/*_broken.wbt*
+simulation/webots/worlds/roadwise_highway_folder_backup/
+
+# Generated Webots video intermediates
+assets/p8_demo/webots_footage/initial_pass/
+assets/p8_demo/webots_footage/keyframes/
+assets/final_demo/webots_footage/keyframes/

@@ -1,0 +1,73 @@
+{
+  "scenario_id": "S5_vehicle_merging",
+  "scenario_name": "merging",
+  "seed": 46,
+  "world_path": "simulation/webots/worlds/roadwise_p5_merging.wbt",
+  "sumo_config_path": "simulation/webots/worlds/scenarios/merging/sumo.sumocfg",
+  "ego_spawn": {
+    "x": -120.0,
+    "y": 6.875,
+    "heading_rad": 3.141592653589793,
+    "length": 4.93,
+    "width": 1.86
+  },
+  "initial_per_dir": 120,
+  "vehicle_mix": {
+    "car": 0.7,
+    "truck": 0.15,
+    "motorcycle": 0.15
+  },
+  "description": "Right lane 0_3 closes at t=6.0s via SUMO closingLaneReroute, forcing motorcycle, car, and truck to merge into ego lane.",
+  "expected_trigger_time_s": 6.0,
+  "actual_trigger_time_s": 6.91,
+  "observed_event_metadata": {
+    "event": "lane_0_3_to_0_2_merge_onsets",
+    "actor_onsets_s": {
+      "p5_merge_moto": 6.91,
+      "p5_merge_truck": 7.21
+    }
+  },
+  "key_actors": [
+    {
+      "sumo_id": "p5_merge_moto",
+      "role": "merging_motorcycle",
+      "vehicle_class": "motorcycle",
+      "length": 2.8,
+      "width": 0.9,
+      "initial_lane": "0_3",
+      "initial_world_x": -164.6,
+      "initial_world_y": 3.18,
+      "initial_speed_mps": 15.5
+    },
+    {
+      "sumo_id": "p5_merge_car",
+      "role": "merging_car",
+      "vehicle_class": "car",
+      "length": 4.8,
+      "width": 1.9,
+      "initial_lane": "0_3",
+      "initial_world_x": -193.6,
+      "initial_world_y": 3.18,
+      "initial_speed_mps": 14.5
+    },
+    {
+      "sumo_id": "p5_merge_truck",
+      "role": "merging_truck",
+      "vehicle_class": "truck",
+      "length": 8.0,
+      "width": 2.4,
+      "initial_lane": "0_3",
+      "initial_world_x": -224.0,
+      "initial_world_y": 3.18,
+      "initial_speed_mps": 13.0
+    }
+  ],
+  "acceptance_criteria": {
+    "min_sim_duration_s": 20.0,
+    "min_detection_rate": 0.65,
+    "min_track_continuity": 0.5,
+    "max_p95_latency_ms": 100.0,
+    "require_key_actors_detected": true
+  },
+  "latest_run_dir": "experiments/shadow_20261221_003123"
+}

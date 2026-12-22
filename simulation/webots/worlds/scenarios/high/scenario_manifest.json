@@ -1,0 +1,34 @@
+{
+  "scenario_id": "S1_high_density",
+  "scenario_name": "high",
+  "seed": 42,
+  "world_path": "simulation/webots/worlds/roadwise_dense_high.wbt",
+  "sumo_config_path": "simulation/webots/worlds/scenarios/high/sumo.sumocfg",
+  "ego_spawn": {
+    "x": -120.0,
+    "y": 6.875,
+    "heading_rad": 3.141592653589793,
+    "length": 4.93,
+    "width": 1.86
+  },
+  "initial_per_dir": 675,
+  "vehicle_mix": {
+    "car": 0.8,
+    "motorcycle": 0.08,
+    "truck": 0.06,
+    "bus": 0.06
+  },
+  "description": "High-density multi-lane highway traffic (675 veh/dir, ~45 veh/km/lane).",
+  "expected_trigger_time_s": null,
+  "actual_trigger_time_s": null,
+  "observed_event_metadata": {},
+  "key_actors": [],
+  "acceptance_criteria": {
+    "min_sim_duration_s": 20.0,
+    "min_active_tracks_max": 12,
+    "min_detection_rate": 0.6,
+    "min_track_continuity": 0.5,
+    "max_p95_latency_ms": 100.0
+  },
+  "latest_run_dir": "experiments/shadow_20261221_003527"
+}

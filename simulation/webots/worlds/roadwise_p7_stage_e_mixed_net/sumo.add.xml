@@ -1,0 +1,7 @@
+<additional>
+  <variableSpeedSign id="vss_e" lanes="0_2">
+    <step time="0.0" speed="9.5"/>
+    <step time="7.5" speed="2.0"/>
+    <step time="14.0" speed="8.5"/>
+  </variableSpeedSign>
+</additional>

@@ -1,0 +1,492 @@
+{
+  "device": "cuda",
+  "iterations": 30,
+  "stages": [
+    {
+      "tracks": 1,
+      "radar_decode": {
+        "mean_ms": 0.033,
+        "median_ms": 0.028,
+        "p95_ms": 0.059,
+        "max_ms": 0.062
+      },
+      "track_association": {
+        "mean_ms": 0.376,
+        "median_ms": 0.354,
+        "p95_ms": 0.636,
+        "max_ms": 0.719
+      },
+      "history_extraction": {
+        "mean_ms": 0.175,
+        "median_ms": 0.145,
+        "p95_ms": 0.29,
+        "max_ms": 0.836
+      },
+      "cv_prediction": {
+        "mean_ms": 0.038,
+        "median_ms": 0.026,
+        "p95_ms": 0.061,
+        "max_ms": 0.26
+      },
+      "lstm_v2_inference": {
+        "mean_ms": 2.964,
+        "median_ms": 2.534,
+        "p95_ms": 4.151,
+        "max_ms": 11.911
+      },
+      "gru_v3_inference": {
+        "mean_ms": 3.208,
+        "median_ms": 2.764,
+        "p95_ms": 5.528,
+        "max_ms": 5.836
+      },
+      "obb_geometry_batch": {
+        "mean_ms": 0.188,
+        "median_ms": 0.165,
+        "p95_ms": 0.306,
+        "max_ms": 0.479
+      },
+      "multi_hypothesis_batch": {
+        "mean_ms": 0.125,
+        "median_ms": 0.111,
+        "p95_ms": 0.209,
+        "max_ms": 0.211
+      },
+      "risk_evaluation": {
+        "mean_ms": 0.739,
+        "median_ms": 0.674,
+        "p95_ms": 1.175,
+        "max_ms": 1.411
+      },
+      "planner": {
+        "mean_ms": 1.076,
+        "median_ms": 0.941,
+        "p95_ms": 1.784,
+        "max_ms": 2.032
+      },
+      "supervisor": {
+        "mean_ms": 0.119,
+        "median_ms": 0.104,
+        "p95_ms": 0.199,
+        "max_ms": 0.207
+      },
+      "logging_and_misc": {
+        "mean_ms": 1.816,
+        "median_ms": 1.705,
+        "p95_ms": 2.827,
+        "max_ms": 3.224
+      },
+      "complete_pipeline": {
+        "mean_ms": 9.789,
+        "median_ms": 9.476,
+        "p95_ms": 15.27,
+        "max_ms": 15.67
+      }
+    },
+    {
+      "tracks": 5,
+      "radar_decode": {
+        "mean_ms": 0.057,
+        "median_ms": 0.058,
+        "p95_ms": 0.091,
+        "max_ms": 0.1
+      },
+      "track_association": {
+        "mean_ms": 1.241,
+        "median_ms": 1.298,
+        "p95_ms": 1.71,
+        "max_ms": 2.174
+      },
+      "history_extraction": {
+        "mean_ms": 1.473,
+        "median_ms": 0.779,
+        "p95_ms": 3.691,
+        "max_ms": 5.057
+      },
+      "cv_prediction": {
+        "mean_ms": 0.104,
+        "median_ms": 0.088,
+        "p95_ms": 0.184,
+        "max_ms": 0.227
+      },
+      "lstm_v2_inference": {
+        "mean_ms": 3.873,
+        "median_ms": 3.922,
+        "p95_ms": 5.652,
+        "max_ms": 5.835
+      },
+      "gru_v3_inference": {
+        "mean_ms": 4.478,
+        "median_ms": 4.597,
+        "p95_ms": 6.255,
+        "max_ms": 6.693
+      },
+      "obb_geometry_batch": {
+        "mean_ms": 0.421,
+        "median_ms": 0.43,
+        "p95_ms": 0.613,
+        "max_ms": 0.796
+      },
+      "multi_hypothesis_batch": {
+        "mean_ms": 0.226,
+        "median_ms": 0.232,
+        "p95_ms": 0.321,
+        "max_ms": 0.43
+      },
+      "risk_evaluation": {
+        "mean_ms": 2.188,
+        "median_ms": 2.152,
+        "p95_ms": 3.002,
+        "max_ms": 3.356
+      },
+      "planner": {
+        "mean_ms": 3.037,
+        "median_ms": 3.05,
+        "p95_ms": 4.307,
+        "max_ms": 4.965
+      },
+      "supervisor": {
+        "mean_ms": 0.219,
+        "median_ms": 0.225,
+        "p95_ms": 0.313,
+        "max_ms": 0.34
+      },
+      "logging_and_misc": {
+        "mean_ms": 4.206,
+        "median_ms": 4.081,
+        "p95_ms": 6.46,
+        "max_ms": 7.297
+      },
+      "complete_pipeline": {
+        "mean_ms": 21.436,
+        "median_ms": 19.372,
+        "p95_ms": 32.479,
+        "max_ms": 35.033
+      }
+    },
+    {
+      "tracks": 10,
+      "radar_decode": {
+        "mean_ms": 0.062,
+        "median_ms": 0.052,
+        "p95_ms": 0.113,
+        "max_ms": 0.207
+      },
+      "track_association": {
+        "mean_ms": 1.935,
+        "median_ms": 1.906,
+        "p95_ms": 3.059,
+        "max_ms": 3.407
+      },
+      "history_extraction": {
+        "mean_ms": 2.988,
+        "median_ms": 2.467,
+        "p95_ms": 5.898,
+        "max_ms": 6.025
+      },
+      "cv_prediction": {
+        "mean_ms": 0.15,
+        "median_ms": 0.148,
+        "p95_ms": 0.213,
+        "max_ms": 0.249
+      },
+      "lstm_v2_inference": {
+        "mean_ms": 4.567,
+        "median_ms": 4.514,
+        "p95_ms": 6.905,
+        "max_ms": 7.661
+      },
+      "gru_v3_inference": {
+        "mean_ms": 5.001,
+        "median_ms": 4.842,
+        "p95_ms": 6.616,
+        "max_ms": 7.647
+      },
+      "obb_geometry_batch": {
+        "mean_ms": 0.568,
+        "median_ms": 0.584,
+        "p95_ms": 0.781,
+        "max_ms": 0.923
+      },
+      "multi_hypothesis_batch": {
+        "mean_ms": 0.246,
+        "median_ms": 0.266,
+        "p95_ms": 0.317,
+        "max_ms": 0.365
+      },
+      "risk_evaluation": {
+        "mean_ms": 9.525,
+        "median_ms": 3.582,
+        "p95_ms": 52.959,
+        "max_ms": 101.773
+      },
+      "planner": {
+        "mean_ms": 4.103,
+        "median_ms": 3.864,
+        "p95_ms": 5.45,
+        "max_ms": 5.693
+      },
+      "supervisor": {
+        "mean_ms": 0.245,
+        "median_ms": 0.226,
+        "p95_ms": 0.322,
+        "max_ms": 0.848
+      },
+      "logging_and_misc": {
+        "mean_ms": 4.923,
+        "median_ms": 4.829,
+        "p95_ms": 7.127,
+        "max_ms": 10.791
+      },
+      "complete_pipeline": {
+        "mean_ms": 26.051,
+        "median_ms": 25.112,
+        "p95_ms": 34.236,
+        "max_ms": 38.186
+      }
+    },
+    {
+      "tracks": 20,
+      "radar_decode": {
+        "mean_ms": 0.092,
+        "median_ms": 0.092,
+        "p95_ms": 0.15,
+        "max_ms": 0.178
+      },
+      "track_association": {
+        "mean_ms": 4.746,
+        "median_ms": 3.583,
+        "p95_ms": 6.823,
+        "max_ms": 37.603
+      },
+      "history_extraction": {
+        "mean_ms": 6.205,
+        "median_ms": 5.838,
+        "p95_ms": 12.017,
+        "max_ms": 17.437
+      },
+      "cv_prediction": {
+        "mean_ms": 0.262,
+        "median_ms": 0.258,
+        "p95_ms": 0.418,
+        "max_ms": 0.827
+      },
+      "lstm_v2_inference": {
+        "mean_ms": 5.619,
+        "median_ms": 5.049,
+        "p95_ms": 8.527,
+        "max_ms": 20.523
+      },
+      "gru_v3_inference": {
+        "mean_ms": 6.261,
+        "median_ms": 5.657,
+        "p95_ms": 12.317,
+        "max_ms": 18.963
+      },
+      "obb_geometry_batch": {
+        "mean_ms": 0.848,
+        "median_ms": 0.809,
+        "p95_ms": 1.621,
+        "max_ms": 2.202
+      },
+      "multi_hypothesis_batch": {
+        "mean_ms": 0.29,
+        "median_ms": 0.252,
+        "p95_ms": 0.55,
+        "max_ms": 1.069
+      },
+      "risk_evaluation": {
+        "mean_ms": 11.537,
+        "median_ms": 5.719,
+        "p95_ms": 55.812,
+        "max_ms": 92.816
+      },
+      "planner": {
+        "mean_ms": 7.58,
+        "median_ms": 7.419,
+        "p95_ms": 12.011,
+        "max_ms": 15.405
+      },
+      "supervisor": {
+        "mean_ms": 0.293,
+        "median_ms": 0.297,
+        "p95_ms": 0.455,
+        "max_ms": 0.532
+      },
+      "logging_and_misc": {
+        "mean_ms": 7.699,
+        "median_ms": 7.67,
+        "p95_ms": 13.385,
+        "max_ms": 16.484
+      },
+      "complete_pipeline": {
+        "mean_ms": 52.195,
+        "median_ms": 40.302,
+        "p95_ms": 134.685,
+        "max_ms": 209.377
+      }
+    },
+    {
+      "tracks": 32,
+      "radar_decode": {
+        "mean_ms": 0.099,
+        "median_ms": 0.093,
+        "p95_ms": 0.14,
+        "max_ms": 0.172
+      },
+      "track_association": {
+        "mean_ms": 5.523,
+        "median_ms": 5.163,
+        "p95_ms": 8.096,
+        "max_ms": 16.251
+      },
+      "history_extraction": {
+        "mean_ms": 8.749,
+        "median_ms": 9.361,
+        "p95_ms": 16.95,
+        "max_ms": 20.103
+      },
+      "cv_prediction": {
+        "mean_ms": 0.363,
+        "median_ms": 0.381,
+        "p95_ms": 0.505,
+        "max_ms": 0.587
+      },
+      "lstm_v2_inference": {
+        "mean_ms": 9.355,
+        "median_ms": 9.498,
+        "p95_ms": 13.565,
+        "max_ms": 14.131
+      },
+      "gru_v3_inference": {
+        "mean_ms": 9.006,
+        "median_ms": 8.999,
+        "p95_ms": 12.902,
+        "max_ms": 14.136
+      },
+      "obb_geometry_batch": {
+        "mean_ms": 1.102,
+        "median_ms": 1.133,
+        "p95_ms": 1.551,
+        "max_ms": 1.646
+      },
+      "multi_hypothesis_batch": {
+        "mean_ms": 0.325,
+        "median_ms": 0.343,
+        "p95_ms": 0.438,
+        "max_ms": 0.548
+      },
+      "risk_evaluation": {
+        "mean_ms": 17.482,
+        "median_ms": 7.767,
+        "p95_ms": 98.29,
+        "max_ms": 112.412
+      },
+      "planner": {
+        "mean_ms": 10.713,
+        "median_ms": 10.698,
+        "p95_ms": 14.636,
+        "max_ms": 18.282
+      },
+      "supervisor": {
+        "mean_ms": 0.362,
+        "median_ms": 0.364,
+        "p95_ms": 0.55,
+        "max_ms": 0.587
+      },
+      "logging_and_misc": {
+        "mean_ms": 11.116,
+        "median_ms": 9.557,
+        "p95_ms": 20.261,
+        "max_ms": 21.13
+      },
+      "complete_pipeline": {
+        "mean_ms": 76.406,
+        "median_ms": 64.964,
+        "p95_ms": 169.412,
+        "max_ms": 176.89
+      }
+    },
+    {
+      "tracks": 64,
+      "radar_decode": {
+        "mean_ms": 0.16,
+        "median_ms": 0.162,
+        "p95_ms": 0.239,
+        "max_ms": 0.244
+      },
+      "track_association": {
+        "mean_ms": 13.187,
+        "median_ms": 10.92,
+        "p95_ms": 31.696,
+        "max_ms": 34.488
+      },
+      "history_extraction": {
+        "mean_ms": 15.36,
+        "median_ms": 13.081,
+        "p95_ms": 27.294,
+        "max_ms": 30.907
+      },
+      "cv_prediction": {
+        "mean_ms": 0.688,
+        "median_ms": 0.661,
+        "p95_ms": 0.971,
+        "max_ms": 1.066
+      },
+      "lstm_v2_inference": {
+        "mean_ms": 21.265,
+        "median_ms": 20.804,
+        "p95_ms": 25.38,
+        "max_ms": 27.273
+      },
+      "gru_v3_inference": {
+        "mean_ms": 18.445,
+        "median_ms": 18.408,
+        "p95_ms": 22.236,
+        "max_ms": 23.841
+      },
+      "obb_geometry_batch": {
+        "mean_ms": 2.169,
+        "median_ms": 2.1,
+        "p95_ms": 2.795,
+        "max_ms": 3.451
+      },
+      "multi_hypothesis_batch": {
+        "mean_ms": 0.457,
+        "median_ms": 0.465,
+        "p95_ms": 0.651,
+        "max_ms": 0.701
+      },
+      "risk_evaluation": {
+        "mean_ms": 38.377,
+        "median_ms": 16.803,
+        "p95_ms": 128.447,
+        "max_ms": 161.631
+      },
+      "planner": {
+        "mean_ms": 20.489,
+        "median_ms": 20.833,
+        "p95_ms": 29.08,
+        "max_ms": 31.367
+      },
+      "supervisor": {
+        "mean_ms": 0.459,
+        "median_ms": 0.419,
+        "p95_ms": 0.699,
+        "max_ms": 0.827
+      },
+      "logging_and_misc": {
+        "mean_ms": 16.227,
+        "median_ms": 9.892,
+        "p95_ms": 34.29,
+        "max_ms": 41.782
+      },
+      "complete_pipeline": {
+        "mean_ms": 162.524,
+        "median_ms": 144.057,
+        "p95_ms": 261.315,
+        "max_ms": 288.459
+      }
+    }
+  ]
+}

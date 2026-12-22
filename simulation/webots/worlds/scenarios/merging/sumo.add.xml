@@ -1,0 +1,7 @@
+<additional>
+  <rerouter id="p5_merge_rerouter" edges="0">
+    <interval begin="6.0" end="26.0">
+      <closingLaneReroute id="0_3" disallow="all"/>
+    </interval>
+  </rerouter>
+</additional>

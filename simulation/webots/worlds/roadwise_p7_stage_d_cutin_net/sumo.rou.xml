@@ -1,0 +1,7 @@
+<routes>
+  <vType id="d1_truck" accel="1.0" decel="4.0" sigma="0.0" length="8.0" width="2.4" minGap="4.0" maxSpeed="4.0" guiShape="truck" vClass="truck" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="d1_cutin_car" accel="2.5" decel="5.0" sigma="0.0" length="4.8" width="1.9" minGap="2.0" maxSpeed="7.8" lcStrategic="1.0" lcCooperative="0.0" lcSpeedGain="40.0" lcKeepRight="0.0" lcAssertive="5.0"/>
+  <route id="1" edges="0"/>
+  <vehicle id="d1_slow_truck" type="d1_truck" route="1" depart="0" departLane="1" departPos="206.00" departSpeed="4.0"/>
+  <vehicle id="d1_cutin_car" type="d1_cutin_car" route="1" depart="0" departLane="1" departPos="166.00" departSpeed="7.8"/>
+</routes>

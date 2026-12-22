@@ -1,0 +1,8 @@
+<additional>
+  <rerouter id="p5_occlusion_rerouter" edges="0">
+    <interval begin="5.5" end="10.0">
+      <closingLaneReroute id="0_1" disallow="all"/>
+      <closingLaneReroute id="0_3" disallow="all"/>
+    </interval>
+  </rerouter>
+</additional>

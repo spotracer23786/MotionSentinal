@@ -1,0 +1,42 @@
+[
+  {
+    "log_dir": "shadow_20261221_111837",
+    "output_mp4": "assets\\final_demo\\clips\\clip_a_high_density_shadow_1080p.mp4",
+    "keyframe_png": "assets\\final_demo\\keyframes\\keyframe_a_high_density_shadow.png",
+    "sim_frames_used": 100,
+    "video_frames": 300,
+    "duration_s": 10.0,
+    "resolution": "1920x1080",
+    "fps": 30
+  },
+  {
+    "log_dir": "shadow_20261221_111837",
+    "output_mp4": "assets\\final_demo\\clips\\clip_d_prediction_uncertainty_1080p.mp4",
+    "keyframe_png": "assets\\final_demo\\keyframes\\keyframe_d_prediction_uncertainty.png",
+    "sim_frames_used": 100,
+    "video_frames": 300,
+    "duration_s": 10.0,
+    "resolution": "1920x1080",
+    "fps": 30
+  },
+  {
+    "log_dir": "p7t_d2_sudden_brake_20261222_104431",
+    "output_mp4": "assets\\final_demo\\clips\\clip_b_sudden_braking_1080p.mp4",
+    "keyframe_png": "assets\\final_demo\\keyframes\\keyframe_b_sudden_braking.png",
+    "sim_frames_used": 130,
+    "video_frames": 390,
+    "duration_s": 13.0,
+    "resolution": "1920x1080",
+    "fps": 30
+  },
+  {
+    "log_dir": "p7t_e1_mixed_20261222_104247",
+    "output_mp4": "assets\\final_demo\\clips\\clip_c_mixed_closed_loop_1080p.mp4",
+    "keyframe_png": "assets\\final_demo\\keyframes\\keyframe_c_mixed_closed_loop.png",
+    "sim_frames_used": 140,
+    "video_frames": 420,
+    "duration_s": 14.0,
+    "resolution": "1920x1080",
+    "fps": 30
+  }
+]

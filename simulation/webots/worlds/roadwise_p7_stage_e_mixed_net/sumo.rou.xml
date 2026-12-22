@@ -1,0 +1,14 @@
+<routes>
+  <vType id="e_car" accel="2.2" decel="6.0" sigma="0.0" length="4.8" width="1.9" minGap="3.0" maxSpeed="11.0" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="e_moto" accel="3.0" decel="5.0" sigma="0.0" length="2.8" width="0.9" minGap="2.0" maxSpeed="12.5" guiShape="motorcycle" vClass="motorcycle" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="e_truck" accel="1.0" decel="4.0" sigma="0.0" length="8.0" width="2.4" minGap="4.0" maxSpeed="8.5" guiShape="truck" vClass="truck" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <vType id="e_bus" accel="1.0" decel="4.0" sigma="0.0" length="10.0" width="2.5" minGap="4.5" maxSpeed="9.0" guiShape="bus" vClass="bus" lcStrategic="0.0" lcSpeedGain="0.0" lcKeepRight="0.0" lcCooperative="0.0"/>
+  <route id="1" edges="0"/>
+  <route id="0" edges="1"/>
+  <vehicle id="e_lead_car" type="e_car" route="1" depart="0" departLane="2" departPos="165.00" departSpeed="9.5"/>
+  <vehicle id="e_truck_left" type="e_truck" route="1" depart="0" departLane="1" departPos="172.00" departSpeed="8.2"/>
+  <vehicle id="e_moto_right" type="e_moto" route="1" depart="0" departLane="3" departPos="165.00" departSpeed="11.5"/>
+  <vehicle id="e_bus_left_ahead" type="e_bus" route="1" depart="0" departLane="1" departPos="210.00" departSpeed="8.5"/>
+  <vehicle id="e_car_right_ahead" type="e_car" route="1" depart="0" departLane="3" departPos="195.00" departSpeed="9.2"/>
+  <vehicle id="e_opp_car" type="e_car" route="0" depart="0" departLane="2" departPos="4760.00" departSpeed="11.0"/>
+</routes>

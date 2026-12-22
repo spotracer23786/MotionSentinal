@@ -1,0 +1,7 @@
+<additional>
+  <variableSpeedSign id="vss_sudden_brake" lanes="0_2">
+    <step time="0.0" speed="17.0"/>
+    <step time="7.5" speed="3.5"/>
+    <step time="14.5" speed="14.0"/>
+  </variableSpeedSign>
+</additional>
